@@ -125,3 +125,6 @@ a.card{transition:transform .15s,box-shadow .15s,border-color .15s}a.card:hover{
 @media(max-width:800px){.foot .wrap{grid-template-columns:1fr}}
 .fab{display:none}
 @media(max-width:760px){.fab{display:block;position:fixed;left:14px;right:14px;bottom:14px;z-index:40;text-align:center;background:var(--gold);color:var(--ink);font:800 1.02rem Manrope;padding:15px;border-radius:10px;text-decoration:none;box-shadow:0 6px 22px rgba(0,0,0,.3)}}
+/* SEO week 1: keyword H1 shown in kicker style, Mark's line keeps the headline look */
+.hero h1.kicker{display:block;max-width:44ch;font:700 .82rem/1.5 Inter,system-ui,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 18px}
+.h1like{font:800 clamp(2.1rem,5vw,3.6rem)/1.15 Manrope,Arial,sans-serif;letter-spacing:-.02em;color:#fff;max-width:17ch;margin:0 0 .5em}
